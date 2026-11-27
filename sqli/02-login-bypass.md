@@ -18,7 +18,7 @@
 
 **Payload:**
 - **Username:** `administrator'--`
-- **Password:** '123'
+- **Password:** `123`
 
 **Как это работает на уровне БД:**
 `SELECT * FROM users WHERE username = 'administrator'--' AND password = '...'`
