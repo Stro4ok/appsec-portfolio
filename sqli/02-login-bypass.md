@@ -28,13 +28,13 @@
 ![Решение лаборатории №2](./02-login-bypass-solved.png)
 
 ## 🛡️ Как это исправить (Remediation)
-**Исправление:** Использовать параметризованные запросы (Prepared Statements).
+Использовать параметризованные запросы (Prepared Statements).
 
-*Пример на PHP (PDO):*
-```php
-// УЯЗВИМО:
-$query = "SELECT * FROM users WHERE username = '$username' AND password = '$password'";
+*Пример на Python (sqlite3):*
+```python
+# УЯЗВИМО (конкатенация строк):
+query = f"SELECT * FROM products WHERE category = '{user_input}'"
 
-// БЕЗОПАСНО:
-$stmt = $pdo->prepare('SELECT * FROM users WHERE username = :username AND password = :password');
-$stmt->execute(['username' => $username, 'password' => $password]);
+# БЕЗОПАСНО (параметризованный запрос):
+query = "SELECT * FROM products WHERE category = ?"
+cursor.execute(query, (user_input,))
