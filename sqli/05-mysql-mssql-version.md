@@ -36,12 +36,17 @@
 ## 🛡️ Как это исправить (Remediation)
 Использовать параметризованные запросы (Prepared Statements). Пользовательский ввод не должен конкатенироваться со строкой SQL-запроса.
 
-*Пример на C# (ADO.NET):*
-```csharp
-// УЯЗВИМО:
-string query = "SELECT * FROM products WHERE category = '" + userInput + "'";
+*Пример на Python (библиотека `sqlite3`):*
+```python
+import sqlite3
 
-// БЕЗОПАСНО:
-string query = "SELECT * FROM products WHERE category = @category";
-SqlCommand cmd = new SqlCommand(query, connection);
-cmd.Parameters.AddWithValue("@category", userInput);
+# УЯЗВИМО (конкатенация строк):
+def get_products_vulnerable(user_input):
+    query = f"SELECT * FROM products WHERE category = '{user_input}'"
+    # cursor.execute(query) ...
+
+# БЕЗОПАСНО (параметризованный запрос):
+def get_products_secure(user_input):
+    # Знак '?' — это плейсхолдер. Ввод обрабатывается строго как данные.
+    query = "SELECT * FROM products WHERE category = ?"
+    cursor.execute(query, (user_input,))
