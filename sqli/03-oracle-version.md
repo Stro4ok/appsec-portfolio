@@ -20,7 +20,7 @@
 
 *Результат: на странице отображается строка `Oracle Database 11g Express Edition Release 11.2.0.2.0 - 64bit Production`.*
 
-![Решение лаборатории №4](./04-oracle-version-solved.png)
+![Решение лаборатории №4](./03-oracle-version-solved.png)
 
 ## 🛡️ Как это исправить (Remediation)
 Использовать параметризованные запросы (Prepared Statements).
