@@ -13,7 +13,7 @@
 ## 🚀 Как запустить
 1. Установите библиотеку `requests`: `pip install requests`
 2. Запустите скрипт: `python sqli_fuzzer.py <URL>`
-3. Пример: `python sqli_fuzzer.py "http://testphp.vulnweb.com/artists.php?artist=1"`
+3. Пример: `python sqli_fuzzer.py "https://0a2a00f6044f314783c6560300cf0072.web-security-academy.net/filter?category=Gifts"`
 
 ## 🛡️ Доказательство работы
 Скрипт был успешно протестирован на лаборатории PortSwigger Web Security Academy. Он автоматически обнаружил уязвимость, зафиксировав падение сервера с кодом 500 после внедрения кавычки.
