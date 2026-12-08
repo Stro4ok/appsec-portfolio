@@ -21,3 +21,7 @@
 * [03. Определение версии БД на Oracle](sqli/03-oracle-version.md)
 * [04. Определение версии БД на MySQL и Microsoft](sqli/04-mysql-mssql-version.md)
 * [05. UNION-атака (Извлечение данных)](sqli/05-union-retrieving-data.md)
+
+### 🛠️ Инструменты (Tools)
+
+* [Simple SQLi Fuzzer](tools/README.md) — Мини-скрипт на Python для автоматизации поиска SQL-инъекций.
