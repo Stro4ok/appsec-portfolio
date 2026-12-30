@@ -27,7 +27,7 @@
 В MySQL используется `@version`, в Microsoft SQL Server — `@@version`.
 
 **Payload:**
-`category=Pets' UNION SELECT @@version, NULL#`
+`category=Pets' UNION SELECT @version, NULL#`
 
 *Результат: на странице отображается строка версии СУБД (`8.0.42-0ubuntu0.20.04.1`).*
 
