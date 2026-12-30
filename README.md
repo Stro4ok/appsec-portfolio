@@ -14,11 +14,6 @@
 * Определение типа и версии СУБД (Oracle, MySQL, Microsoft).
 * Использование `UNION`-атак: определение количества колонок и вывод данных из других таблиц.
 
-### 2. XSS
-В данном разделе собраны разборы лабораторных работ по Cross-Site Scripting.
-
-* [01. Reflected XSS в HTML-контексте без кодирования](xss/01-reflected-xss.md)
-
 ### 📂 Ссылки на разборы:
 
 * [01. Извлечение скрытых данных через WHERE clause](sqli/01-hidden-data.md)
@@ -26,6 +21,18 @@
 * [03. Определение версии БД на Oracle](sqli/03-oracle-version.md)
 * [04. Определение версии БД на MySQL и Microsoft](sqli/04-mysql-mssql-version.md)
 * [05. UNION-атака (Извлечение данных)](sqli/05-union-retrieving-data.md)
+
+### 2. XSS
+В данном разделе собраны разборы лабораторных работ по Cross-Site Scripting.
+
+**Освоенные техники:**
+* Отражённый XSS (Reflected XSS) в HTML-контексте без кодирования.
+* Выход из контекста существующего `<script>`-блока с помощью `</script>`.
+* Использование Burp Suite Repeater для перехвата и модификации запроса.
+
+**Разборы:**
+* [01. Reflected XSS в HTML-контексте без кодирования](xss/01-reflected-xss.md)
+
 
 ### 🛠️ Инструменты (Tools)
 
