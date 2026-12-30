@@ -25,12 +25,6 @@
 
 ![Доказательство работы скрипта](./sqli_fuzzer_proof.png)
 
-```text
-[*] Тестируем URL: https://0a2a00f6044f314783c6560300cf0072.web-security-academy.net/filter?category=Gifts
-[*] Тестируем параметр: category
-[+] Базовый ответ: Статус 200, длина 4887 байт.
-[*] Отправляем payload: https://0a2a00f6044f314783c6560300cf0072.web-security-academy.net/filter?category=Gifts%27
-[!!!] ВОЗМОЖНАЯ УЯЗВИМОСТЬ: Статус вернул код ошибки 500
 ## ⚠️ Ограничения
 
 - Не является полноценным сканером: не использует сложные payload'ы и не обходит WAF.
