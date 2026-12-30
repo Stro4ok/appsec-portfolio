@@ -23,7 +23,7 @@
 
 Скрипт был успешно протестирован на лаборатории PortSwigger Web Security Academy. Он автоматически обнаружил уязвимость, зафиксировав падение сервера с кодом 500 после внедрения кавычки.
 
-![Доказательство работы скрипта](./sql_fuzzer_proof.png)
+![Доказательство работы скрипта](./sqli_fuzzer_proof.png)
 
 ```text
 [*] Тестируем URL: https://0a2a00f6044f314783c6560300cf0072.web-security-academy.net/filter?category=Gifts
