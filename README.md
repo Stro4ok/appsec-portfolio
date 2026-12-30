@@ -31,7 +31,7 @@
 * Использование Burp Suite Repeater для перехвата и модификации запроса.
 * XSS в контексте HTML-атрибута: выход через закрытие кавычки и внедрение обработчика события (`autofocus onfocus`).
 
-**Разборы:**
+### 📂 Ссылки на разборы:
 * [01. Reflected XSS в HTML-контексте без кодирования](xss/01-reflected-xss.md)
 * [02. Reflected XSS в атрибуте с HTML-экранированием угловых скобок](xss/02-reflected-xss-attribute.md)
 
