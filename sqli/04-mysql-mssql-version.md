@@ -24,7 +24,7 @@
 *Вывод: обе колонки текстовые.*
 
 ## ⚔️ Шаг 3: Получение версии БД
-В MySQL и Microsoft SQL Server версия хранится в глобальной переменной `@@version`.
+В MySQL используется `@version`, в Microsoft SQL Server — `@@version`
 
 **Payload:**
 `category=Pets' UNION SELECT @@version, NULL#`
